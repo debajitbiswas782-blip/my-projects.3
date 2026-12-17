@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kesar Darbar – Modern Indian Dining</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav><b>Kesar Darbar</b><div><a href="#about">Story</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#chef">Chef</a><a class="btn" style="padding:9px 20px" href="#reserve">Reserve</a></div></nav>
+
+<header class="hero">
+  <div class="ph shade" data-img="hero" data-label="Kesar Darbar dining room"></div>
+  <div class="wrap">
+    <h1 class="layer">Fire, saffron and slow-cooked gravies.</h1>
+    <p>Tandoor-fired kebabs, dum biryani sealed with dough, and desserts finished at the table. Modern Indian dining, dinner nightly.</p>
+    <a class="btn" href="#reserve">Book a table</a>
+  </div>
+</header>
+
+<section id="about"><div class="wrap about">
+  <div class="ph" data-img="interior" data-label="The dining room"></div>
+  <div>
+    <h2>A dining room built around the flame.</h2>
+    <p>Kesar Darbar began with one clay tandoor and a family notebook of recipes. Today the room is lit low and gold, the kitchen is open to the floor, and every spice is toasted and ground in-house each morning.</p>
+    <p>Come for a long table of shared plates, or a quiet dosa and mocktail at the café counter.</p>
+  </div>
+</div></section>
+
+<section style="background:var(--deep)"><div class="wrap">
+  <h2>Signature dishes</h2>
+  <div class="sig" id="sig"></div>
+</div></section>
+
+<section id="menu"><div class="wrap">
+  <h2>From our menu</h2>
+  <div class="tabs" id="tabs"></div>
+  <div class="menu" id="menuGrid"></div>
+</div></section>
+
+<section id="gallery" style="background:var(--deep)"><div class="wrap">
+  <h2>Inside Kesar Darbar</h2>
+  <div class="gal" id="gal"></div>
+</div></section>
+
+<section id="chef"><div class="wrap chef">
+  <div class="copy">
+    <h2>Chef Arjun Mehra</h2>
+    <p>Trained in Lucknow and Hyderabad, Chef Arjun runs a kitchen where marinades rest for a full day and every biryani is sealed and steamed to order.</p>
+    <p>Ask for the chef's tasting table: seven courses, paced to your evening.</p>
+  </div>
+  <div class="pair">
+    <div class="ph" data-img="chef" data-label="Chef at the pass"></div>
+    <div class="ph" data-img="prep" data-label="Plating"></div>
+    <div class="ph" data-img="spices" data-label="Whole spices"></div>
+  </div>
+</div></section>
+
+<section class="res" id="reserve">
+  <div class="ph shade" data-img="ambience" data-label="Candlelit tables"></div>
+  <div class="wrap">
+    <div><h2>Reserve your table</h2><p>Tell us when you'd like to dine. We'll confirm by phone within the hour.</p></div>
+    <form id="rf">
+      <label>Name<input required name="n" autocomplete="name"></label>
+      <label>Phone<input required name="p" type="tel" autocomplete="tel"></label>
+      <div class="row">
+        <label>Date<input required type="date" name="d"></label>
+        <label>Guests<select name="g"><option>2</option><option>3</option><option>4</option><option>5–6</option><option>7+</option></select></label>
+      </div>
+      <button class="btn" style="border:0;cursor:pointer;font:inherit;font-weight:700">Request reservation</button>
+      <div class="done" id="done" role="status"></div>
+    </form>
+  </div>
+</section>
+<button id="cartBtn">Your order (0)</button>
+<aside id="cart" aria-label="Order"><h3>Your order</h3><div id="ci"></div><div class="tot"><span>Total</span><span id="tot">₹0</span></div><a class="btn" id="wa" href="#" target="_blank" rel="noopener">Order on WhatsApp</a><p style="margin-top:14px"><a href="#" id="closeCart" style="color:var(--mut)">Close</a></p></aside>
+<footer>Kesar Darbar · Open daily, dinner from 6 pm · Photography: Unsplash contributors</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
